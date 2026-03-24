@@ -1,0 +1,14 @@
+{
+  "files": {
+    "main.css": "/ai-learning-universe/static/css/main.31d6cfe0.css",
+    "main.js": "/ai-learning-universe/static/js/main.079ad8c0.js",
+    "static/js/453.7ca49828.chunk.js": "/ai-learning-universe/static/js/453.7ca49828.chunk.js",
+    "index.html": "/ai-learning-universe/index.html",
+    "main.079ad8c0.js.map": "/ai-learning-universe/static/js/main.079ad8c0.js.map",
+    "453.7ca49828.chunk.js.map": "/ai-learning-universe/static/js/453.7ca49828.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.31d6cfe0.css",
+    "static/js/main.079ad8c0.js"
+  ]
+}
