@@ -1,70 +1,117 @@
-# Getting Started with Create React App
+# 🤖 AI Learning Universe
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+> An all-in-one interactive platform teaching Artificial Intelligence to learners aged 8–15 — with mindfulness, gamification, and real-world connections built in.
 
-## Available Scripts
+🔗 **Live Demo:** [vishva.github.io/ai-learning-universe](https://paradise-007.github.io/ai-learning-universe/)
 
-In the project directory, you can run:
+---
 
-### `npm start`
+## 🚀 What is this?
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+AI Learning Universe is a free, browser-based educational app that makes learning AI concepts fun, calm and meaningful for young learners. No sign-up. No downloads. Just open and learn.
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+Every module starts with a **mindfulness moment**, connects AI to **everyday life**, includes **interactive challenges**, and ends with a **creative hands-on activity** — making it enjoyable and memorable for ages 8 to 15.
 
-### `npm test`
+---
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## 🧠 Modules
 
-### `npm run build`
+| # | Module | Real-World Connection | Age |
+|---|---|---|---|
+| 1 | 🤖 What is AI? | Daily life & spam filters | 8–12 |
+| 2 | 🧠 Machine Learning | Cooking & photo tagging | 9–13 |
+| 3 | ⚡ Neural Networks | How your brain works | 10–14 |
+| 4 | 🌍 AI Helps the World | Doctors, farming & weather | 10–15 |
+| 5 | ⚖️ AI Ethics & Fairness | School rules & fairness | 11–15 |
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+---
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## ✨ Key Features
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+- 🌿 **Mindfulness-first** — every lesson opens with breathing, gratitude or observation exercises
+- 🎮 **Gamified learning** — XP points, levels, streaks and 8 unlockable achievements  
+- 🧩 **5 lesson types** — Learn cards, Quizzes, Spam detector, Label trainer, Design matcher
+- 🌍 **Real-world connections** — every AI concept tied to something kids experience daily
+- 👦👨‍👩‍👧🍎 **3 view modes** — Student, Parent and Teacher with dedicated tips
+- 💜 **Parent Tips** — conversation starters for home
+- 🍎 **Teacher Tips** — classroom projects and discussion prompts
 
-### `npm run eject`
+---
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+## 🛠️ Technology Stack
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+| Layer | Technology |
+|---|---|
+| Frontend Framework | React 18 |
+| Styling | Inline CSS + CSS Animations |
+| Fonts | Google Fonts — Fredoka One + Nunito |
+| State Management | React Hooks (useState, useEffect) |
+| Deployment | GitHub Pages via gh-pages |
+| Build Tool | Create React App |
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+---
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+## 📦 Getting Started
 
-## Learn More
+### Run locally
+```bash
+git clone https://github.com/vishv/ai-learning-universe.git
+cd ai-learning-universe
+npm install
+npm start
+```
+Opens at `http://localhost:3000`
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+### Deploy to GitHub Pages
+```bash
+npm run deploy
+```
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+---
 
-### Code Splitting
+## 🗂️ Project Structure
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+```
+ai-learning-universe/
+├── public/
+│   └── index.html
+├── src/
+│   ├── App.js          ← all components + data
+│   └── index.css       ← reset styles
+├── package.json        ← scripts + homepage config
+└── README.md
+```
 
-### Analyzing the Bundle Size
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+## 👩‍💻 Product Flow
 
-### Making a Progressive Web App
+```
+Home Screen
+├── View Mode Toggle (Student / Parent / Teacher)
+├── Module Cards → Select a Module
+│   └── Lesson 1: Mindfulness Exercise
+│   └── Lesson 2: Learn Card + Fun Fact
+│   └── Lesson 3: Interactive Quiz
+│   └── Lesson 4: Hands-on Activity (Spam / Label / Design)
+│   └── Lesson 5: Creative Activity + Tips
+│       └── Complete Screen → XP + Reflection
+└── Achievements Tab → Track Progress
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+---
 
-### Advanced Configuration
+## 🤝 Contributing
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+Pull requests are welcome! To add a new module, fix a bug or improve accessibility — open an issue first to discuss.
 
-### Deployment
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+## 📄 License
 
-### `npm run build` fails to minify
+MIT — free to use, share and adapt for educational purposes.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+---
+
+> *"Your curiosity is your superpower."* 🌱  
+> Built with love for curious young minds everywhere.
